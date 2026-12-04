@@ -1,12 +1,7 @@
 # Notes
 
-## Overview
+Last updated: 2026-12-04T14:00:01.035Z
 
-Work in progress.
+## Progress
 
-## TODO
-
-- [ ] Define requirements
-- [ ] Implement core functionality
-- [ ] Add tests
-- [ ] Write documentation
+- handle empty response gracefully
